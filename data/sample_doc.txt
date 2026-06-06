@@ -1,0 +1,8 @@
+The Local RAG Agent is a private, offline conversational search tool.
+It is built using Python, LlamaIndex, ChromaDB, and Ollama.
+Here are some key facts about this system:
+1. LLM Model: Llama 3.2 (3B parameter model, optimized for local operation).
+2. Embedding Model: Nomic Embed Text (offers high-quality text representations).
+3. Database: ChromaDB, a lightweight developer-friendly vector database which persists index data inside the './chroma_db' folder.
+4. Interface: Both a command-line interface (cli.py) and a web dashboard (app.py) are available.
+5. Privacy: No data leaves this computer. All computations and retrievals are run strictly locally.
